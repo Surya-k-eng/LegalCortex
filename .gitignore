@@ -11,3 +11,6 @@ logs/*
 data/
 storage/
 docs/
+*.zip
+!logs/*.json
+!logs/*.md

@@ -1,0 +1,42 @@
+[
+  {
+    "document_id": "controlled-ocr-en",
+    "category": "ocr_text",
+    "method": "ocr",
+    "ocr_lang": "eng",
+    "ref_chars": 319,
+    "cer_exact": 0.00627,
+    "cer_ws_normalised": 0.0,
+    "mean_confidence": 95.5,
+    "amounts_ok": true,
+    "negations_ok": true,
+    "ref_amounts": [
+      "INR 480,000",
+      "INR 80,000"
+    ],
+    "got_amounts": [
+      "INR 480,000",
+      "INR 80,000"
+    ]
+  },
+  {
+    "document_id": "controlled-ocr-hi",
+    "category": "hindi_text",
+    "method": "ocr",
+    "ocr_lang": "eng+hin",
+    "ref_chars": 308,
+    "cer_exact": 0.00649,
+    "cer_ws_normalised": 0.00326,
+    "mean_confidence": 94.3,
+    "amounts_ok": true,
+    "negations_ok": true,
+    "ref_amounts": [
+      "4,80,000 रुपये",
+      "80,000 रुपये"
+    ],
+    "got_amounts": [
+      "4,80,000 रुपये",
+      "80,000 रुपये"
+    ]
+  }
+]

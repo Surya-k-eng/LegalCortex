@@ -1,0 +1,407 @@
+{
+  "dense_backend": "sbert:BAAI/bge-small-en-v1.5",
+  "cache_hit": false,
+  "use_cache": true,
+  "coverage": {
+    "records": 244,
+    "words": 1000000,
+    "passages": 7172
+  },
+  "dense_dim": 384,
+  "run_counts": {
+    "queries": 10,
+    "warmup_per_query": 1,
+    "repeats_per_query": 5,
+    "timed_searches_per_method": 50,
+    "setup_runs": 1
+  },
+  "setup_s": {
+    "read_corpus_s": 0.088,
+    "chunk_s": 1.02,
+    "build_bm25_s": 3.601,
+    "dense_build_s": 1339.985,
+    "dense_save_cache_s": 0.039,
+    "dense_model_first_query_load_s": 3.658
+  },
+  "dense_passages_per_s": 5.4,
+  "latency_ms": {
+    "sparse": {
+      "filter_s": {
+        "n": 50,
+        "mean_ms": 3.17,
+        "median_ms": 3.43,
+        "p95_ms": 4.98,
+        "max_ms": 5.63
+      },
+      "sparse_score_s": {
+        "n": 50,
+        "mean_ms": 48.78,
+        "median_ms": 48.19,
+        "p95_ms": 72.52,
+        "max_ms": 97.37
+      },
+      "sparse_rank_s": {
+        "n": 50,
+        "mean_ms": 0.35,
+        "median_ms": 0.35,
+        "p95_ms": 0.51,
+        "max_ms": 0.78
+      },
+      "total_s": {
+        "n": 50,
+        "mean_ms": 52.35,
+        "median_ms": 52.56,
+        "p95_ms": 74.56,
+        "max_ms": 101.13
+      }
+    },
+    "dense": {
+      "filter_s": {
+        "n": 50,
+        "mean_ms": 2.71,
+        "median_ms": 2.85,
+        "p95_ms": 4.28,
+        "max_ms": 4.94
+      },
+      "dense_encode_s": {
+        "n": 50,
+        "mean_ms": 56.29,
+        "median_ms": 54.71,
+        "p95_ms": 76.37,
+        "max_ms": 92.27
+      },
+      "dense_score_rank_s": {
+        "n": 50,
+        "mean_ms": 1.21,
+        "median_ms": 1.2,
+        "p95_ms": 1.41,
+        "max_ms": 1.51
+      },
+      "total_s": {
+        "n": 50,
+        "mean_ms": 60.25,
+        "median_ms": 58.66,
+        "p95_ms": 81.75,
+        "max_ms": 97.95
+      }
+    },
+    "hybrid": {
+      "filter_s": {
+        "n": 50,
+        "mean_ms": 2.81,
+        "median_ms": 3.05,
+        "p95_ms": 4.22,
+        "max_ms": 4.23
+      },
+      "sparse_score_s": {
+        "n": 50,
+        "mean_ms": 41.8,
+        "median_ms": 40.53,
+        "p95_ms": 63.69,
+        "max_ms": 64.37
+      },
+      "sparse_rank_s": {
+        "n": 50,
+        "mean_ms": 0.29,
+        "median_ms": 0.3,
+        "p95_ms": 0.4,
+        "max_ms": 0.57
+      },
+      "dense_encode_s": {
+        "n": 50,
+        "mean_ms": 57.92,
+        "median_ms": 57.47,
+        "p95_ms": 69.49,
+        "max_ms": 129.37
+      },
+      "dense_score_rank_s": {
+        "n": 50,
+        "mean_ms": 1.21,
+        "median_ms": 1.2,
+        "p95_ms": 1.4,
+        "max_ms": 1.63
+      },
+      "fuse_s": {
+        "n": 50,
+        "mean_ms": 0.19,
+        "median_ms": 0.2,
+        "p95_ms": 0.24,
+        "max_ms": 0.29
+      },
+      "total_s": {
+        "n": 50,
+        "mean_ms": 104.24,
+        "median_ms": 104.3,
+        "p95_ms": 128.16,
+        "max_ms": 187.35
+      }
+    }
+  },
+  "memory_mib": {
+    "start_mib": 112.5,
+    "after_read_corpus_mib": 121.8,
+    "after_chunk_mib": 131.7,
+    "after_bm25_mib": 141.7,
+    "after_dense_mib": 201.1,
+    "after_queries_mib": 223.9,
+    "peak_rss_mib": 445.7
+  },
+  "hardware": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 190 Stepping 0, GenuineIntel",
+    "logical_cores": 8,
+    "ram_total_gib": 7.7,
+    "python": "3.14.8",
+    "gpu_used": false,
+    "torch": "2.16.0+cpu",
+    "torch_threads": 8,
+    "gpu_available": false
+  },
+  "evaluation": {
+    "sparse": {
+      "per_query": {
+        "Q01": {
+          "recall@5": 1.0,
+          "mrr@5": 0.5,
+          "first_hit_rank": 2,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.5
+        },
+        "Q02": {
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "first_hit_rank": null,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.25
+        },
+        "Q03": {
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "first_hit_rank": 1,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q04": {
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "first_hit_rank": 1,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q05": {
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "first_hit_rank": 1,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q06": {
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "first_hit_rank": null,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q07": {
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "first_hit_rank": 1,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q08": {
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "first_hit_rank": 1,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q09": {
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "first_hit_rank": 1,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q10": {
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "first_hit_rank": null,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        }
+      },
+      "mean": {
+        "recall@5": 0.7,
+        "mrr@5": 0.65,
+        "doc_recall@5": 1.0,
+        "doc_mrr@5": 0.875
+      }
+    },
+    "dense": {
+      "per_query": {
+        "Q01": {
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "first_hit_rank": null,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.3333333333333333
+        },
+        "Q02": {
+          "recall@5": 1.0,
+          "mrr@5": 0.3333333333333333,
+          "first_hit_rank": 3,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.3333333333333333
+        },
+        "Q03": {
+          "recall@5": 1.0,
+          "mrr@5": 0.5,
+          "first_hit_rank": 2,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.5
+        },
+        "Q04": {
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "first_hit_rank": 1,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q05": {
+          "recall@5": 1.0,
+          "mrr@5": 0.5,
+          "first_hit_rank": 2,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q06": {
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "first_hit_rank": null,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q07": {
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "first_hit_rank": 1,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q08": {
+          "recall@5": 1.0,
+          "mrr@5": 0.3333333333333333,
+          "first_hit_rank": 3,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q09": {
+          "recall@5": 1.0,
+          "mrr@5": 0.5,
+          "first_hit_rank": 2,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q10": {
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "first_hit_rank": null,
+          "doc_recall@5": 0.5,
+          "doc_mrr@5": 1.0
+        }
+      },
+      "mean": {
+        "recall@5": 0.7,
+        "mrr@5": 0.4166666666666667,
+        "doc_recall@5": 0.95,
+        "doc_mrr@5": 0.8166666666666667
+      }
+    },
+    "hybrid": {
+      "per_query": {
+        "Q01": {
+          "recall@5": 1.0,
+          "mrr@5": 0.25,
+          "first_hit_rank": 4,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.3333333333333333
+        },
+        "Q02": {
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "first_hit_rank": null,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.25
+        },
+        "Q03": {
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "first_hit_rank": 1,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q04": {
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "first_hit_rank": 1,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q05": {
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "first_hit_rank": 1,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q06": {
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "first_hit_rank": null,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q07": {
+          "recall@5": 1.0,
+          "mrr@5": 1.0,
+          "first_hit_rank": 1,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q08": {
+          "recall@5": 1.0,
+          "mrr@5": 0.5,
+          "first_hit_rank": 2,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q09": {
+          "recall@5": 1.0,
+          "mrr@5": 0.5,
+          "first_hit_rank": 2,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0
+        },
+        "Q10": {
+          "recall@5": 0.0,
+          "mrr@5": 0.0,
+          "first_hit_rank": null,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.5
+        }
+      },
+      "mean": {
+        "recall@5": 0.7,
+        "mrr@5": 0.525,
+        "doc_recall@5": 1.0,
+        "doc_mrr@5": 0.8083333333333333
+      }
+    }
+  },
+  "notes": [
+    "Single process, CPU only, no GPU.",
+    "Per-query latency excludes one-time setup; the first query also loads the dense model (dense_model_first_query_load_s).",
+    "Cache: dense embeddings are saved under storage/indexes; a cache hit skips the build."
+  ]
+}

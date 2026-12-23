@@ -1,0 +1,531 @@
+{
+  "dense": "sbert:BAAI/bge-small-en-v1.5",
+  "method": "hybrid",
+  "graph": {
+    "nodes": 50,
+    "links": 281,
+    "links_by_type": {
+      "defined_in": 14,
+      "mentions": 258,
+      "cites": 9
+    },
+    "ambiguous_sections": 84,
+    "ambiguous_case_mentions": 30,
+    "sections_without_statute_text": [
+      "section:Arbitration and Conciliation Act, 1996 s.23",
+      "section:Arbitration and Conciliation Act, 1996 s.28",
+      "section:Arbitration and Conciliation Act, 1996 s.34",
+      "section:Arbitration and Conciliation Act, 1996 s.68",
+      "section:Arbitration and Conciliation Act, 1996 s.69",
+      "section:Arbitration and Conciliation Act, 1996 s.70",
+      "section:Central Excise Act s.11A",
+      "section:Competition Act s.43A",
+      "section:English Arbitration Act s.68",
+      "section:Foreign Awards Act s.7",
+      "section:Gujarat Sales Tax Act s.45",
+      "section:Gujarat Sales Tax Act s.47",
+      "section:Gujarat Sales Tax Act s.55A",
+      "section:Gujarat VAT Act s.34",
+      "section:Indian Contract Act, 1872 s.20",
+      "section:Indian Contract Act, 1872 s.32",
+      "section:Indian Contract Act, 1872 s.56",
+      "section:Indian Contract Act, 1872 s.63",
+      "section:Orissa Sales Tax Act s.25",
+      "section:People Act s.90",
+      "section:People Act s.92",
+      "section:Protocol and Convention Act s.7",
+      "section:Punjab Agricultural Produce Markets Act s.23A",
+      "section:Rajasthan Sales Tax Act s.78",
+      "section:Specific Relief Act s.42",
+      "section:Transfer of Property Act s.54"
+    ]
+  },
+  "cases": {
+    "Q09": {
+      "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+      "filters": {
+        "document_type": "statutory_extract"
+      },
+      "off": {
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "first_hit_rank": 2,
+        "doc_recall@5": 1.0,
+        "doc_mrr@5": 1.0
+      },
+      "on": {
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "first_hit_rank": 2,
+        "doc_recall@5": 1.0,
+        "doc_mrr@5": 1.0
+      },
+      "top5_off": [
+        [
+          "statute-contract-extract:1798-2944",
+          "Indian Contract Act, 1872 - supplied pag"
+        ],
+        [
+          "statute-contract-extract:11661-12628",
+          "Indian Contract Act, 1872 - supplied pag"
+        ],
+        [
+          "statute-contract-extract:5354-6524",
+          "Indian Contract Act, 1872 - supplied pag"
+        ],
+        [
+          "statute-contract-extract:7667-8715",
+          "Indian Contract Act, 1872 - supplied pag"
+        ],
+        [
+          "statute-contract-extract:8538-9483",
+          "Indian Contract Act, 1872 - supplied pag"
+        ]
+      ],
+      "top5_on": [
+        [
+          "statute-contract-extract:1798-2944",
+          "Indian Contract Act, 1872 - supplied pag",
+          "usual",
+          null
+        ],
+        [
+          "statute-contract-extract:11661-12628",
+          "Indian Contract Act, 1872 - supplied pag",
+          "usual",
+          null
+        ],
+        [
+          "statute-contract-extract:5354-6524",
+          "Indian Contract Act, 1872 - supplied pag",
+          "usual",
+          null
+        ],
+        [
+          "statute-contract-extract:7667-8715",
+          "Indian Contract Act, 1872 - supplied pag",
+          "usual",
+          null
+        ],
+        [
+          "statute-contract-extract:8538-9483",
+          "Indian Contract Act, 1872 - supplied pag",
+          "usual",
+          null
+        ]
+      ],
+      "graph_candidates": [],
+      "graph_used_in_top5": [],
+      "dropped_by_filters": {
+        "type filter: record is judgment": 68
+      }
+    },
+    "Q01": {
+      "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": "2005-12-31"
+      },
+      "off": {
+        "recall@5": 1.0,
+        "mrr@5": 0.25,
+        "first_hit_rank": 4,
+        "doc_recall@5": 1.0,
+        "doc_mrr@5": 0.3333333333333333
+      },
+      "on": {
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "first_hit_rank": null,
+        "doc_recall@5": 1.0,
+        "doc_mrr@5": 0.25
+      },
+      "top5_off": [
+        [
+          "sc-2438a5933b0f5db1:59688-60770",
+          "Oil & Natural Gas Corporation Ltd vs Saw"
+        ],
+        [
+          "sc-2438a5933b0f5db1:80371-81559",
+          "Oil & Natural Gas Corporation Ltd vs Saw"
+        ],
+        [
+          "sc-26aa2adfaf277f30:7779-8799",
+          "Maula Bux vs Union Of India (Uoi)"
+        ],
+        [
+          "sc-796c056cd27c4167:23483-24318",
+          "Fateh Chand vs Balkishan Das"
+        ],
+        [
+          "sc-26aa2adfaf277f30:8669-9578",
+          "Maula Bux vs Union Of India (Uoi)"
+        ]
+      ],
+      "top5_on": [
+        [
+          "sc-2438a5933b0f5db1:59688-60770",
+          "Oil & Natural Gas Corporation Ltd vs Saw",
+          "usual",
+          null
+        ],
+        [
+          "sc-2438a5933b0f5db1:80371-81559",
+          "Oil & Natural Gas Corporation Ltd vs Saw",
+          "usual",
+          null
+        ],
+        [
+          "sc-26aa2adfaf277f30:7779-8799",
+          "Maula Bux vs Union Of India (Uoi)",
+          "usual",
+          null
+        ],
+        [
+          "sc-7e4e483983b04ca5:11213-12306",
+          "Maula Bux vs Union Of India",
+          "graph",
+          "co-mention"
+        ],
+        [
+          "sc-26aa2adfaf277f30:7096-8026",
+          "Maula Bux vs Union Of India (Uoi)",
+          "graph",
+          "co-mention"
+        ]
+      ],
+      "graph_candidates": [
+        {
+          "passage_id": "sc-26aa2adfaf277f30:7779-8799",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+          "via_links": [
+            "L091",
+            "L027"
+          ],
+          "matches_reference": false
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:11213-12306",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+          "via_links": [
+            "L091",
+            "L018"
+          ],
+          "matches_reference": false
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:7096-8026",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+          "via_links": [
+            "L091",
+            "L025"
+          ],
+          "matches_reference": false
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:2933-4129",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+          "via_links": [
+            "L091",
+            "L021"
+          ],
+          "matches_reference": false
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:22835-23640",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Fateh Chand vs Balkishan Das",
+          "via_links": [
+            "L091",
+            "L015"
+          ],
+          "matches_reference": true
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:6111-7244",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+          "via_links": [
+            "L091",
+            "L023"
+          ],
+          "matches_reference": false
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10229-11135",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+          "via_links": [
+            "L091",
+            "L031"
+          ],
+          "matches_reference": false
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:9580-10475",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+          "via_links": [
+            "L091",
+            "L029"
+          ],
+          "matches_reference": false
+        }
+      ],
+      "graph_used_in_top5": [
+        "sc-7e4e483983b04ca5:11213-12306",
+        "sc-26aa2adfaf277f30:7096-8026"
+      ],
+      "dropped_by_filters": {
+        "court filter: court metadata missing": 7,
+        "date filter: decided 2015-01-09": 163
+      }
+    },
+    "Q02": {
+      "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": "2005-12-31"
+      },
+      "off": {
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "first_hit_rank": null,
+        "doc_recall@5": 1.0,
+        "doc_mrr@5": 0.25
+      },
+      "on": {
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "first_hit_rank": null,
+        "doc_recall@5": 1.0,
+        "doc_mrr@5": 0.25
+      },
+      "top5_off": [
+        [
+          "sc-2438a5933b0f5db1:80371-81559",
+          "Oil & Natural Gas Corporation Ltd vs Saw"
+        ],
+        [
+          "sc-2438a5933b0f5db1:56812-57904",
+          "Oil & Natural Gas Corporation Ltd vs Saw"
+        ],
+        [
+          "sc-26aa2adfaf277f30:11671-12770",
+          "Maula Bux vs Union Of India (Uoi)"
+        ],
+        [
+          "sc-796c056cd27c4167:24103-25182",
+          "Fateh Chand vs Balkishan Das"
+        ],
+        [
+          "sc-26aa2adfaf277f30:10818-11875",
+          "Maula Bux vs Union Of India (Uoi)"
+        ]
+      ],
+      "top5_on": [
+        [
+          "sc-2438a5933b0f5db1:80371-81559",
+          "Oil & Natural Gas Corporation Ltd vs Saw",
+          "usual",
+          null
+        ],
+        [
+          "sc-2438a5933b0f5db1:56812-57904",
+          "Oil & Natural Gas Corporation Ltd vs Saw",
+          "usual",
+          null
+        ],
+        [
+          "sc-26aa2adfaf277f30:11671-12770",
+          "Maula Bux vs Union Of India (Uoi)",
+          "usual",
+          null
+        ],
+        [
+          "sc-26aa2adfaf277f30:10818-11875",
+          "Maula Bux vs Union Of India (Uoi)",
+          "graph",
+          "co-mention"
+        ],
+        [
+          "sc-796c056cd27c4167:28626-29514",
+          "Fateh Chand vs Balkishan Das",
+          "graph",
+          "co-mention"
+        ]
+      ],
+      "graph_candidates": [
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10818-11875",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+          "via_links": [
+            "L099",
+            "L031"
+          ],
+          "matches_reference": false
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:28626-29514",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Fateh Chand vs Balkishan Das",
+          "via_links": [
+            "L099",
+            "L016"
+          ],
+          "matches_reference": false
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:6111-7244",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+          "via_links": [
+            "L099",
+            "L023"
+          ],
+          "matches_reference": false
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10130-11312",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+          "via_links": [
+            "L099",
+            "L017"
+          ],
+          "matches_reference": false
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:11213-12306",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+          "via_links": [
+            "L099",
+            "L018"
+          ],
+          "matches_reference": false
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:7779-8799",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+          "via_links": [
+            "L099",
+            "L027"
+          ],
+          "matches_reference": false
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:7096-8026",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+          "via_links": [
+            "L099",
+            "L025"
+          ],
+          "matches_reference": false
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:2933-4129",
+          "hop": "co-mention",
+          "seed_rank": 1,
+          "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+          "via_links": [
+            "L099",
+            "L021"
+          ],
+          "matches_reference": false
+        }
+      ],
+      "graph_used_in_top5": [
+        "sc-26aa2adfaf277f30:10818-11875",
+        "sc-796c056cd27c4167:28626-29514"
+      ],
+      "dropped_by_filters": {
+        "court filter: court metadata missing": 4,
+        "date filter: decided 2015-01-09": 88
+      }
+    }
+  },
+  "example_path": {
+    "case": "Q01",
+    "path": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd --mentions--> section:Indian Contract Act, 1872 s.74 <--mentions-- Maula Bux vs Union Of India (Uoi)",
+    "retrieved_passage": "sc-26aa2adfaf277f30:7779-8799",
+    "links": [
+      {
+        "link_id": "L091",
+        "type": "mentions",
+        "record_id": "sc-2438a5933b0f5db1",
+        "char_start": 59786,
+        "char_end": 60124,
+        "support": "With regard to claim of remaining sum of Rs.24000/-, the Court referred to Section 74 of Indian Contract Act and observed that Section 74 deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by way of penalty."
+      },
+      {
+        "link_id": "L027",
+        "type": "mentions",
+        "record_id": "sc-26aa2adfaf277f30",
+        "char_start": 8027,
+        "char_end": 8346,
+        "support": "There is however no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach of contract an amount received under the contract is sought to be forfeited."
+      }
+    ]
+  },
+  "ambiguity": {
+    "ambiguous_case_mentions": 30,
+    "ambiguous_section_mentions": 84,
+    "ambiguous_case_examples": [
+      {
+        "record_id": "sc-7e4e483983b04ca5",
+        "short_name": "Fateh Chand",
+        "could_be": [
+          "sc-796c056cd27c4167"
+        ],
+        "char_start": 11290
+      },
+      {
+        "record_id": "sc-7e4e483983b04ca5",
+        "short_name": "Maula Bux",
+        "could_be": [
+          "sc-7e4e483983b04ca5",
+          "sc-26aa2adfaf277f30"
+        ],
+        "char_start": 4080
+      },
+      {
+        "record_id": "sc-7e4e483983b04ca5",
+        "short_name": "Maula Bux",
+        "could_be": [
+          "sc-7e4e483983b04ca5",
+          "sc-26aa2adfaf277f30"
+        ],
+        "char_start": 17464
+      }
+    ],
+    "sections_without_supplied_statute_text": [
+      "section:Indian Contract Act, 1872 s.20",
+      "section:Indian Contract Act, 1872 s.32",
+      "section:Indian Contract Act, 1872 s.56",
+      "section:Indian Contract Act, 1872 s.63"
+    ]
+  }
+}

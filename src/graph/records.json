@@ -1,0 +1,22 @@
+{
+  "purpose": "The 11 public corpus records of the graph experiment (Task 2, Part 2). Private client files are never graphed.",
+  "test_cases": {
+    "Q09": "required; statute question about Section 74, no court/date filter (statute has no court/date metadata)",
+    "Q01": "Section 74 judgment question; Fateh Chand is the reference document",
+    "Q02": "Section 73/74 evidence question; Maula Bux is the reference document; chosen because plain search misses its reference passage, so links have something to repair"
+  },
+  "selection_rule": "reference documents of Q01/Q02/Q09 + every document in the top-5 of Sparse/Dense/Hybrid for those cases + judgments in the 244-record corpus that cite Contract Act sections 70-75 or cite one of these cases by name (found by scanning the corpus text), + the Arbitration and Limitation extracts so Q09 has same-type decoys",
+  "records": [
+    {"id": "statute-contract-extract",   "kind": "statute",  "why": "Indian Contract Act extract: ss. 70-75 (Q09 reference document)"},
+    {"id": "statute-arbitration-extract","kind": "statute",  "why": "decoy statute for Q09; ss. 3-8"},
+    {"id": "statute-limitation-extract", "kind": "statute",  "why": "decoy statute for Q09; ss. 18-19"},
+    {"id": "sc-796c056cd27c4167", "kind": "judgment", "why": "Fateh Chand v Balkishan Das (1963) - Q01 reference; s.74 authority"},
+    {"id": "sc-7e4e483983b04ca5", "kind": "judgment", "why": "Maula Bux v Union of India (1969) - Q02 reference"},
+    {"id": "sc-26aa2adfaf277f30", "kind": "judgment", "why": "second record of the SAME case family as Maula Bux (duplicate-version ambiguity)"},
+    {"id": "sc-2438a5933b0f5db1", "kind": "judgment", "why": "ONGC v Saw Pipes (2003) - cites Fateh Chand and Maula Bux, discusses ss. 73-74"},
+    {"id": "sc-a2ed0c333c005b26", "kind": "judgment", "why": "Kailash Nath v DDA (2015) - discusses s.74; post-2005, so the date filter in Q01/Q02 must hide it"},
+    {"id": "sc-74f1b1c23655d62b", "kind": "judgment", "why": "State of Gujarat v Saw Pipes (2023) - similar name to ONGC v Saw Pipes (name ambiguity)"},
+    {"id": "sc-8fcec41b4f558d04", "kind": "judgment", "why": "Satyabrata Ghose (1953) - discusses s.56, which is NOT in the supplied extract (unsuccessful path)"},
+    {"id": "sc-da665960dda3434a", "kind": "judgment", "why": "Sahakari Khand Udyog (2005) - cites Contract Act s.70 (a section the extract does contain)"}
+  ]
+}

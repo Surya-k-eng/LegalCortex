@@ -1,0 +1,870 @@
+{
+  "ok": true,
+  "problems": [],
+  "minutes": {
+    "meeting_id": "matter-a-meeting",
+    "participants": [
+      "Arjun",
+      "Meera",
+      "Nisha"
+    ],
+    "facts": [
+      {
+        "span_id": "S016",
+        "turn_id": "M04",
+        "speaker": "Nisha",
+        "role": "FACT",
+        "quote": "Selecting the correction does not prove that a bank transfer occurred on either date.",
+        "start": 1433,
+        "end": 1518,
+        "confidence": 0.555,
+        "needs_check": true
+      },
+      {
+        "span_id": "S023",
+        "turn_id": "M06",
+        "speaker": "Arjun",
+        "role": "FACT",
+        "quote": "The petition says it was signed under pressure, while the reply calls it voluntary.",
+        "start": 1940,
+        "end": 2023,
+        "confidence": 0.561,
+        "needs_check": true
+      }
+    ],
+    "document_status": [
+      {
+        "span_id": "S003",
+        "turn_id": "M01",
+        "speaker": "Nisha",
+        "role": "DOCUMENT_STATUS",
+        "quote": "The petition says that only INR 80,000 was received, while the original reply says INR 480,000 was paid.",
+        "start": 407,
+        "end": 511,
+        "confidence": 0.656,
+        "needs_check": false
+      },
+      {
+        "span_id": "S004",
+        "turn_id": "M01",
+        "speaker": "Nisha",
+        "role": "DOCUMENT_STATUS",
+        "quote": "Neither document includes a court finding resolving that difference.",
+        "start": 512,
+        "end": 580,
+        "confidence": 0.519,
+        "needs_check": true
+      },
+      {
+        "span_id": "S005",
+        "turn_id": "M02",
+        "speaker": "Meera",
+        "role": "DOCUMENT_STATUS",
+        "quote": "The invoice total is INR 480,000.",
+        "start": 595,
+        "end": 628,
+        "confidence": 0.257,
+        "needs_check": true
+      },
+      {
+        "span_id": "S006",
+        "turn_id": "M02",
+        "speaker": "Meera",
+        "role": "DOCUMENT_STATUS",
+        "quote": "I can explain how the finance folder is organised, but I have not checked the bank records myself.",
+        "start": 629,
+        "end": 727,
+        "confidence": 0.708,
+        "needs_check": false
+      },
+      {
+        "span_id": "S011",
+        "turn_id": "M03",
+        "speaker": "Arjun",
+        "role": "DOCUMENT_STATUS",
+        "quote": "Those are different copies of one response, not two independent confirmations.",
+        "start": 999,
+        "end": 1077,
+        "confidence": 0.419,
+        "needs_check": true
+      },
+      {
+        "span_id": "S021",
+        "turn_id": "M06",
+        "speaker": "Arjun",
+        "role": "DOCUMENT_STATUS",
+        "quote": "The petition also mentions a no-dues certificate.",
+        "start": 1816,
+        "end": 1865,
+        "confidence": 0.435,
+        "needs_check": true
+      },
+      {
+        "span_id": "S038",
+        "turn_id": "M10",
+        "speaker": "Meera",
+        "role": "DOCUMENT_STATUS",
+        "quote": "We have not checked the supporting bank documents, and I do not know whether the certificate copy will arrive in time.",
+        "start": 3216,
+        "end": 3334,
+        "confidence": 0.508,
+        "needs_check": true
+      }
+    ],
+    "legal": [],
+    "decisions": [
+      {
+        "span_id": "S035",
+        "turn_id": "M09",
+        "speaker": "Nisha",
+        "role": "DECISION",
+        "quote": "Leave both fields unassigned in the meeting record; do not assume that the person chairing the call owns it.",
+        "start": 2990,
+        "end": 3098,
+        "confidence": 0.743,
+        "needs_check": false,
+        "text": "Leave both fields unassigned in the meeting record; do not assume that the person chairing the call owns it.",
+        "effect": "records a choice"
+      },
+      {
+        "span_id": "S040",
+        "turn_id": "M11",
+        "speaker": "Nisha",
+        "role": "DECISION",
+        "quote": "We have not agreed to send a demand letter, and no one is authorised by this meeting to send one.",
+        "start": 3412,
+        "end": 3509,
+        "confidence": 0.718,
+        "needs_check": false,
+        "text": "We have not agreed to send a demand letter, and no one is authorised by this meeting to send one.",
+        "effect": "rejects or defers"
+      },
+      {
+        "span_id": "S041",
+        "turn_id": "M11",
+        "speaker": "Nisha",
+        "role": "DECISION",
+        "quote": "Decision: keep any draft for review until the evidence gaps have been considered.",
+        "start": 3510,
+        "end": 3591,
+        "confidence": 0.751,
+        "needs_check": false,
+        "text": "keep any draft for review until the evidence gaps have been considered.",
+        "effect": "records a choice"
+      },
+      {
+        "span_id": "S042",
+        "turn_id": "M11",
+        "speaker": "Nisha",
+        "role": "DECISION",
+        "quote": "Please distinguish that decision from Meera's proposal, so it does not become an invented task to dispatch a letter.",
+        "start": 3592,
+        "end": 3708,
+        "confidence": 0.737,
+        "needs_check": false,
+        "text": "Please distinguish that decision from Meera's proposal, so it does not become an invented task to dispatch a letter.",
+        "effect": "records a choice"
+      },
+      {
+        "span_id": "S044",
+        "turn_id": "M12",
+        "speaker": "Arjun",
+        "role": "DECISION",
+        "quote": "We have not set a deadline for my table update.",
+        "start": 3828,
+        "end": 3875,
+        "confidence": 0.709,
+        "needs_check": false,
+        "text": "We have not set a deadline for my table update.",
+        "effect": "records a choice"
+      }
+    ],
+    "actions": [
+      {
+        "span_id": "S014",
+        "turn_id": "M04",
+        "speaker": "Nisha",
+        "role": "ACTION_ITEM",
+        "quote": "Decision: we will use the corrected reply as the current response for our working comparison and retain the original for tracing older citations.",
+        "start": 1213,
+        "end": 1358,
+        "confidence": 0.846,
+        "needs_check": false,
+        "owner": {
+          "value": "not stated",
+          "basis": "no responsible person is named in the span"
+        },
+        "deadline": {
+          "value": "not stated"
+        },
+        "status": "active",
+        "history": []
+      },
+      {
+        "span_id": "S015",
+        "turn_id": "M04",
+        "speaker": "Nisha",
+        "role": "ACTION_ITEM",
+        "quote": "We will clearly label the two dates as statements in the relevant copies.",
+        "start": 1359,
+        "end": 1432,
+        "confidence": 0.874,
+        "needs_check": false,
+        "owner": {
+          "value": "not stated",
+          "basis": "no responsible person is named in the span"
+        },
+        "deadline": {
+          "value": "not stated"
+        },
+        "status": "active",
+        "history": []
+      },
+      {
+        "span_id": "S017",
+        "turn_id": "M05",
+        "speaker": "Meera",
+        "role": "ACTION_ITEM",
+        "quote": "I will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha",
+        "start": 1533,
+        "end": 1645,
+        "confidence": 0.878,
+        "needs_check": false,
+        "owner": {
+          "value": "Meera",
+          "basis": "first-person commitment by the speaker"
+        },
+        "deadline": {
+          "value": "2026-04-10",
+          "raw": "by 10 April 2026.",
+          "basis": "DEADLINE span S018"
+        },
+        "status": "active",
+        "history": [],
+        "deadline_source": {
+          "span_id": "S018",
+          "turn_id": "M05",
+          "speaker": "Meera",
+          "role": "DEADLINE",
+          "quote": "by 10 April 2026.",
+          "start": 1646,
+          "end": 1663,
+          "confidence": 0.803,
+          "needs_check": false
+        }
+      },
+      {
+        "span_id": "S019",
+        "turn_id": "M05",
+        "speaker": "Meera",
+        "role": "ACTION_ITEM",
+        "quote": "If I cannot locate a payment reference, I will report that gap.",
+        "start": 1664,
+        "end": 1727,
+        "confidence": 0.878,
+        "needs_check": false,
+        "owner": {
+          "value": "Meera",
+          "basis": "first-person commitment by the speaker"
+        },
+        "deadline": {
+          "value": "not stated"
+        },
+        "status": "active",
+        "history": []
+      },
+      {
+        "span_id": "S020",
+        "turn_id": "M05",
+        "speaker": "Meera",
+        "role": "ACTION_ITEM",
+        "quote": "I will not replace a missing bank record with the date stated in a reply.",
+        "start": 1728,
+        "end": 1801,
+        "confidence": 0.717,
+        "needs_check": false,
+        "owner": {
+          "value": "Meera",
+          "basis": "first-person commitment by the speaker",
+          "kind": "undertaking not to"
+        },
+        "deadline": {
+          "value": "not stated"
+        },
+        "status": "active",
+        "history": []
+      },
+      {
+        "span_id": "S026",
+        "turn_id": "M07",
+        "speaker": "Nisha",
+        "role": "ACTION_ITEM",
+        "quote": "Arjun, please prepare the short note",
+        "start": 2321,
+        "end": 2357,
+        "confidence": 0.874,
+        "needs_check": false,
+        "owner": {
+          "value": "Arjun",
+          "basis": "person named in the span"
+        },
+        "deadline": {
+          "value": "2026-04-11",
+          "raw": "by 11 April 2026.",
+          "basis": "DEADLINE span S027"
+        },
+        "status": "active",
+        "history": [],
+        "deadline_source": {
+          "span_id": "S027",
+          "turn_id": "M07",
+          "speaker": "Nisha",
+          "role": "DEADLINE",
+          "quote": "by 11 April 2026.",
+          "start": 2358,
+          "end": 2375,
+          "confidence": 0.803,
+          "needs_check": false
+        }
+      },
+      {
+        "span_id": "S028",
+        "turn_id": "M07",
+        "speaker": "Nisha",
+        "role": "ACTION_ITEM",
+        "quote": "Link the statements about law to the passages you actually used and mark any unanswered question.",
+        "start": 2376,
+        "end": 2473,
+        "confidence": 0.867,
+        "needs_check": false,
+        "owner": {
+          "value": "not stated",
+          "basis": "no responsible person is named in the span"
+        },
+        "deadline": {
+          "value": "not stated"
+        },
+        "status": "active",
+        "history": [],
+        "accepted_by": [
+          {
+            "span_id": "S029",
+            "turn_id": "M08",
+            "speaker": "Arjun",
+            "role": "ACTION_ITEM",
+            "quote": "I accept that action.",
+            "start": 2488,
+            "end": 2509,
+            "confidence": 0.867,
+            "needs_check": false
+          }
+        ]
+      },
+      {
+        "span_id": "S030",
+        "turn_id": "M08",
+        "speaker": "Arjun",
+        "role": "ACTION_ITEM",
+        "quote": "I will keep the note short and include the source passages, not just case names.",
+        "start": 2510,
+        "end": 2590,
+        "confidence": 0.877,
+        "needs_check": false,
+        "owner": {
+          "value": "Arjun",
+          "basis": "first-person commitment by the speaker"
+        },
+        "deadline": {
+          "value": "not stated"
+        },
+        "status": "active",
+        "history": []
+      },
+      {
+        "span_id": "S031",
+        "turn_id": "M08",
+        "speaker": "Arjun",
+        "role": "ACTION_ITEM",
+        "quote": "I will distinguish what a court says from allegations or examples quoted inside a judgment.",
+        "start": 2591,
+        "end": 2682,
+        "confidence": 0.776,
+        "needs_check": false,
+        "owner": {
+          "value": "Arjun",
+          "basis": "first-person commitment by the speaker"
+        },
+        "deadline": {
+          "value": "not stated"
+        },
+        "status": "active",
+        "history": []
+      },
+      {
+        "span_id": "S033",
+        "turn_id": "M09",
+        "speaker": "Nisha",
+        "role": "ACTION_ITEM",
+        "quote": "We also need someone to ask for a readable copy of the signed no-dues certificate.",
+        "start": 2810,
+        "end": 2892,
+        "confidence": 0.87,
+        "needs_check": false,
+        "owner": {
+          "value": "not stated",
+          "basis": "no responsible person is named in the span"
+        },
+        "deadline": {
+          "value": "not stated"
+        },
+        "status": "active",
+        "history": []
+      },
+      {
+        "span_id": "S043",
+        "turn_id": "M12",
+        "speaker": "Arjun",
+        "role": "ACTION_ITEM",
+        "quote": "I will update the comparison table and list the remaining evidence gaps after the bank material arrives.",
+        "start": 3723,
+        "end": 3827,
+        "confidence": 0.879,
+        "needs_check": false,
+        "owner": {
+          "value": "Arjun",
+          "basis": "first-person commitment by the speaker"
+        },
+        "deadline": {
+          "value": "not stated"
+        },
+        "status": "active",
+        "history": []
+      }
+    ],
+    "proposals": [
+      {
+        "span_id": "S007",
+        "turn_id": "M02",
+        "speaker": "Meera",
+        "role": "RECOMMENDATION",
+        "quote": "Please keep the petition's account separate from the respondent's account.",
+        "start": 728,
+        "end": 802,
+        "confidence": 0.817,
+        "needs_check": false,
+        "status": "proposed - no commitment recorded"
+      },
+      {
+        "span_id": "S012",
+        "turn_id": "M03",
+        "speaker": "Arjun",
+        "role": "RECOMMENDATION",
+        "quote": "I suggest keeping both files available so a person opening an older citation can still see the original wording.",
+        "start": 1078,
+        "end": 1190,
+        "confidence": 0.832,
+        "needs_check": false,
+        "status": "proposed - no commitment recorded"
+      },
+      {
+        "span_id": "S024",
+        "turn_id": "M06",
+        "speaker": "Arjun",
+        "role": "RECOMMENDATION",
+        "quote": "We need research that addresses both possibilities, rather than searching only for material that favours the client.",
+        "start": 2024,
+        "end": 2140,
+        "confidence": 0.781,
+        "needs_check": false,
+        "status": "proposed - no commitment recorded"
+      },
+      {
+        "span_id": "S025",
+        "turn_id": "M07",
+        "speaker": "Nisha",
+        "role": "RECOMMENDATION",
+        "quote": "Decision: the research note must include material that helps and material that limits a further payment claim, where the supplied sources support those descriptions.",
+        "start": 2155,
+        "end": 2320,
+        "confidence": 0.777,
+        "needs_check": false,
+        "status": "proposed - no commitment recorded"
+      },
+      {
+        "span_id": "S036",
+        "turn_id": "M10",
+        "speaker": "Meera",
+        "role": "RECOMMENDATION",
+        "quote": "Could we send a demand letter tomorrow?",
+        "start": 3113,
+        "end": 3152,
+        "confidence": 0.83,
+        "needs_check": false,
+        "status": "not adopted (see S040)"
+      },
+      {
+        "span_id": "S039",
+        "turn_id": "M10",
+        "speaker": "Meera",
+        "role": "RECOMMENDATION",
+        "quote": "I would prefer that the record shows this uncertainty clearly.",
+        "start": 3335,
+        "end": 3397,
+        "confidence": 0.8,
+        "needs_check": false,
+        "status": "proposed - no commitment recorded"
+      },
+      {
+        "span_id": "S045",
+        "turn_id": "M12",
+        "speaker": "Arjun",
+        "role": "RECOMMENDATION",
+        "quote": "The petition's missing payment date must remain missing unless that document itself is supplemented; the reply's date should stay in its own column.",
+        "start": 3876,
+        "end": 4024,
+        "confidence": 0.676,
+        "needs_check": false,
+        "status": "proposed - no commitment recorded"
+      }
+    ],
+    "open_questions": [],
+    "risks": [],
+    "events": [],
+    "deadlines_unattached": [
+      {
+        "span_id": "S009",
+        "turn_id": "M03",
+        "speaker": "Arjun",
+        "role": "DEADLINE",
+        "quote": "The original reply puts the payment on 28 March 2026.",
+        "start": 899,
+        "end": 952,
+        "confidence": 0.801,
+        "needs_check": false,
+        "date": "2026-03-28"
+      },
+      {
+        "span_id": "S010",
+        "turn_id": "M03",
+        "speaker": "Arjun",
+        "role": "DEADLINE",
+        "quote": "The corrected reply puts it on 30 March 2026.",
+        "start": 953,
+        "end": 998,
+        "confidence": 0.803,
+        "needs_check": false,
+        "date": "2026-03-30"
+      }
+    ],
+    "required_documents": [
+      {
+        "span_id": "S017",
+        "turn_id": "M05",
+        "speaker": "Meera",
+        "role": "ACTION_ITEM",
+        "quote": "I will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha",
+        "start": 1533,
+        "end": 1645,
+        "confidence": 0.878,
+        "needs_check": false,
+        "owner": {
+          "value": "Meera",
+          "basis": "first-person commitment by the speaker"
+        },
+        "deadline": {
+          "value": "2026-04-10",
+          "raw": "by 10 April 2026.",
+          "basis": "DEADLINE span S018"
+        },
+        "status": "active",
+        "history": [],
+        "deadline_source": {
+          "span_id": "S018",
+          "turn_id": "M05",
+          "speaker": "Meera",
+          "role": "DEADLINE",
+          "quote": "by 10 April 2026.",
+          "start": 1646,
+          "end": 1663,
+          "confidence": 0.803,
+          "needs_check": false
+        },
+        "why": "action to obtain / send a document"
+      },
+      {
+        "span_id": "S033",
+        "turn_id": "M09",
+        "speaker": "Nisha",
+        "role": "ACTION_ITEM",
+        "quote": "We also need someone to ask for a readable copy of the signed no-dues certificate.",
+        "start": 2810,
+        "end": 2892,
+        "confidence": 0.87,
+        "needs_check": false,
+        "owner": {
+          "value": "not stated",
+          "basis": "no responsible person is named in the span"
+        },
+        "deadline": {
+          "value": "not stated"
+        },
+        "status": "active",
+        "history": [],
+        "why": "action to obtain / send a document"
+      },
+      {
+        "span_id": "S006",
+        "turn_id": "M02",
+        "speaker": "Meera",
+        "role": "DOCUMENT_STATUS",
+        "quote": "I can explain how the finance folder is organised, but I have not checked the bank records myself.",
+        "start": 629,
+        "end": 727,
+        "confidence": 0.708,
+        "needs_check": false,
+        "why": "document reported missing / unverified"
+      },
+      {
+        "span_id": "S038",
+        "turn_id": "M10",
+        "speaker": "Meera",
+        "role": "DOCUMENT_STATUS",
+        "quote": "We have not checked the supporting bank documents, and I do not know whether the certificate copy will arrive in time.",
+        "start": 3216,
+        "end": 3334,
+        "confidence": 0.508,
+        "needs_check": true,
+        "why": "document reported missing / unverified"
+      }
+    ]
+  },
+  "markdown": "# Minutes: matter-a-meeting\nParticipants: Arjun, Meera, Nisha\n\n## Decisions\n- \u201cLeave both fields unassigned in the meeting record; do not assume that the person chairing the call owns it.\u201d \u2014 Nisha, M09/S035 [records a choice]\n- \u201cWe have not agreed to send a demand letter, and no one is authorised by this meeting to send one.\u201d \u2014 Nisha, M11/S040 [rejects or defers]\n- \u201cDecision: keep any draft for review until the evidence gaps have been considered.\u201d \u2014 Nisha, M11/S041 [records a choice]\n- \u201cPlease distinguish that decision from Meera's proposal, so it does not become an invented task to dispatch a letter.\u201d \u2014 Nisha, M11/S042 [records a choice]\n- \u201cWe have not set a deadline for my table update.\u201d \u2014 Arjun, M12/S044 [records a choice]\n\n## Actions (only what was assigned or committed)\n- \u201cDecision: we will use the corrected reply as the current response for our working comparison and retain the original for tracing older citations.\u201d \u2014 Nisha, M04/S014\n  - owner: not stated; deadline: not stated; status: active\n- \u201cWe will clearly label the two dates as statements in the relevant copies.\u201d \u2014 Nisha, M04/S015\n  - owner: not stated; deadline: not stated; status: active\n- \u201cI will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha\u201d \u2014 Meera, M05/S017\n  - owner: Meera; deadline: 2026-04-10 (by 10 April 2026.); status: active\n- \u201cIf I cannot locate a payment reference, I will report that gap.\u201d \u2014 Meera, M05/S019\n  - owner: Meera; deadline: not stated; status: active\n- \u201cI will not replace a missing bank record with the date stated in a reply.\u201d \u2014 Meera, M05/S020\n  - owner: Meera; deadline: not stated; status: active\n- \u201cArjun, please prepare the short note\u201d \u2014 Nisha, M07/S026\n  - owner: Arjun; deadline: 2026-04-11 (by 11 April 2026.); status: active\n- \u201cLink the statements about law to the passages you actually used and mark any unanswered question.\u201d \u2014 Nisha, M07/S028\n  - owner: not stated; deadline: not stated; status: active\n- \u201cI will keep the note short and include the source passages, not just case names.\u201d \u2014 Arjun, M08/S030\n  - owner: Arjun; deadline: not stated; status: active\n- \u201cI will distinguish what a court says from allegations or examples quoted inside a judgment.\u201d \u2014 Arjun, M08/S031\n  - owner: Arjun; deadline: not stated; status: active\n- \u201cWe also need someone to ask for a readable copy of the signed no-dues certificate.\u201d \u2014 Nisha, M09/S033\n  - owner: not stated; deadline: not stated; status: active\n- \u201cI will update the comparison table and list the remaining evidence gaps after the bank material arrives.\u201d \u2014 Arjun, M12/S043\n  - owner: Arjun; deadline: not stated; status: active\n\n## Proposals (not commitments)\n- \u201cPlease keep the petition's account separate from the respondent's account.\u201d \u2014 Meera, M02/S007 \u2014 proposed - no commitment recorded\n- \u201cI suggest keeping both files available so a person opening an older citation can still see the original wording.\u201d \u2014 Arjun, M03/S012 \u2014 proposed - no commitment recorded\n- \u201cWe need research that addresses both possibilities, rather than searching only for material that favours the client.\u201d \u2014 Arjun, M06/S024 \u2014 proposed - no commitment recorded\n- \u201cDecision: the research note must include material that helps and material that limits a further payment claim, where the supplied sources support those descriptions.\u201d \u2014 Nisha, M07/S025 \u2014 proposed - no commitment recorded\n- \u201cCould we send a demand letter tomorrow?\u201d \u2014 Meera, M10/S036 \u2014 not adopted (see S040)\n- \u201cI would prefer that the record shows this uncertainty clearly.\u201d \u2014 Meera, M10/S039 \u2014 proposed - no commitment recorded\n- \u201cThe petition's missing payment date must remain missing unless that document itself is supplemented; the reply's date should stay in its own column.\u201d \u2014 Arjun, M12/S045 \u2014 proposed - no commitment recorded\n\n## Required / missing documents\n- \u201cI will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha\u201d \u2014 Meera, M05/S017 \u2014 action to obtain / send a document\n- \u201cWe also need someone to ask for a readable copy of the signed no-dues certificate.\u201d \u2014 Nisha, M09/S033 \u2014 action to obtain / send a document\n- \u201cI can explain how the finance folder is organised, but I have not checked the bank records myself.\u201d \u2014 Meera, M02/S006 \u2014 document reported missing / unverified\n- \u201cWe have not checked the supporting bank documents, and I do not know whether the certificate copy will arrive in time.\u201d \u2014 Meera, M10/S038 (low confidence - check) \u2014 document reported missing / unverified\n\n## Open questions\n- none\n\n## Risks\n- none\n\n## Scheduled events\n- none\n\n## Deadlines not tied to an action\n- \u201cThe original reply puts the payment on 28 March 2026.\u201d \u2014 Arjun, M03/S009\n- \u201cThe corrected reply puts it on 30 March 2026.\u201d \u2014 Arjun, M03/S010\n\n## Legal references and interpretations\n- none\n\n## Document status\n- \u201cThe petition says that only INR 80,000 was received, while the original reply says INR 480,000 was paid.\u201d \u2014 Nisha, M01/S003\n- \u201cNeither document includes a court finding resolving that difference.\u201d \u2014 Nisha, M01/S004 (low confidence - check)\n- \u201cThe invoice total is INR 480,000.\u201d \u2014 Meera, M02/S005 (low confidence - check)\n- \u201cI can explain how the finance folder is organised, but I have not checked the bank records myself.\u201d \u2014 Meera, M02/S006\n- \u201cThose are different copies of one response, not two independent confirmations.\u201d \u2014 Arjun, M03/S011 (low confidence - check)\n- \u201cThe petition also mentions a no-dues certificate.\u201d \u2014 Arjun, M06/S021 (low confidence - check)\n- \u201cWe have not checked the supporting bank documents, and I do not know whether the certificate copy will arrive in time.\u201d \u2014 Meera, M10/S038 (low confidence - check)\n\n## Facts as stated in the meeting (assertions, not verified)\n- \u201cSelecting the correction does not prove that a bank transfer occurred on either date.\u201d \u2014 Nisha, M04/S016 (low confidence - check)\n- \u201cThe petition says it was signed under pressure, while the reply calls it voluntary.\u201d \u2014 Arjun, M06/S023 (low confidence - check)\n",
+  "from_cache": false,
+  "roles": [
+    {
+      "span_id": "S001",
+      "role": "OTHER",
+      "confidence": 0.457
+    },
+    {
+      "span_id": "S002",
+      "role": "OTHER",
+      "confidence": 0.802
+    },
+    {
+      "span_id": "S003",
+      "role": "DOCUMENT_STATUS",
+      "confidence": 0.656
+    },
+    {
+      "span_id": "S004",
+      "role": "DOCUMENT_STATUS",
+      "confidence": 0.519
+    },
+    {
+      "span_id": "S005",
+      "role": "DOCUMENT_STATUS",
+      "confidence": 0.257
+    },
+    {
+      "span_id": "S006",
+      "role": "DOCUMENT_STATUS",
+      "confidence": 0.708
+    },
+    {
+      "span_id": "S007",
+      "role": "RECOMMENDATION",
+      "confidence": 0.817
+    },
+    {
+      "span_id": "S008",
+      "role": "OTHER",
+      "confidence": 0.544
+    },
+    {
+      "span_id": "S009",
+      "role": "DEADLINE",
+      "confidence": 0.801
+    },
+    {
+      "span_id": "S010",
+      "role": "DEADLINE",
+      "confidence": 0.803
+    },
+    {
+      "span_id": "S011",
+      "role": "DOCUMENT_STATUS",
+      "confidence": 0.419
+    },
+    {
+      "span_id": "S012",
+      "role": "RECOMMENDATION",
+      "confidence": 0.832
+    },
+    {
+      "span_id": "S013",
+      "role": "OTHER",
+      "confidence": 0.82
+    },
+    {
+      "span_id": "S014",
+      "role": "ACTION_ITEM",
+      "confidence": 0.846
+    },
+    {
+      "span_id": "S015",
+      "role": "ACTION_ITEM",
+      "confidence": 0.874
+    },
+    {
+      "span_id": "S016",
+      "role": "FACT",
+      "confidence": 0.555
+    },
+    {
+      "span_id": "S017",
+      "role": "ACTION_ITEM",
+      "confidence": 0.878
+    },
+    {
+      "span_id": "S018",
+      "role": "DEADLINE",
+      "confidence": 0.803
+    },
+    {
+      "span_id": "S019",
+      "role": "ACTION_ITEM",
+      "confidence": 0.878
+    },
+    {
+      "span_id": "S020",
+      "role": "ACTION_ITEM",
+      "confidence": 0.717
+    },
+    {
+      "span_id": "S021",
+      "role": "DOCUMENT_STATUS",
+      "confidence": 0.435
+    },
+    {
+      "span_id": "S022",
+      "role": "OTHER",
+      "confidence": 0.571
+    },
+    {
+      "span_id": "S023",
+      "role": "FACT",
+      "confidence": 0.561
+    },
+    {
+      "span_id": "S024",
+      "role": "RECOMMENDATION",
+      "confidence": 0.781
+    },
+    {
+      "span_id": "S025",
+      "role": "RECOMMENDATION",
+      "confidence": 0.777
+    },
+    {
+      "span_id": "S026",
+      "role": "ACTION_ITEM",
+      "confidence": 0.874
+    },
+    {
+      "span_id": "S027",
+      "role": "DEADLINE",
+      "confidence": 0.803
+    },
+    {
+      "span_id": "S028",
+      "role": "ACTION_ITEM",
+      "confidence": 0.867
+    },
+    {
+      "span_id": "S029",
+      "role": "ACTION_ITEM",
+      "confidence": 0.867
+    },
+    {
+      "span_id": "S030",
+      "role": "ACTION_ITEM",
+      "confidence": 0.877
+    },
+    {
+      "span_id": "S031",
+      "role": "ACTION_ITEM",
+      "confidence": 0.776
+    },
+    {
+      "span_id": "S032",
+      "role": "OTHER",
+      "confidence": 0.741
+    },
+    {
+      "span_id": "S033",
+      "role": "ACTION_ITEM",
+      "confidence": 0.87
+    },
+    {
+      "span_id": "S034",
+      "role": "OTHER",
+      "confidence": 0.819
+    },
+    {
+      "span_id": "S035",
+      "role": "DECISION",
+      "confidence": 0.743
+    },
+    {
+      "span_id": "S036",
+      "role": "RECOMMENDATION",
+      "confidence": 0.83
+    },
+    {
+      "span_id": "S037",
+      "role": "OTHER",
+      "confidence": 0.574
+    },
+    {
+      "span_id": "S038",
+      "role": "DOCUMENT_STATUS",
+      "confidence": 0.508
+    },
+    {
+      "span_id": "S039",
+      "role": "RECOMMENDATION",
+      "confidence": 0.8
+    },
+    {
+      "span_id": "S040",
+      "role": "DECISION",
+      "confidence": 0.718
+    },
+    {
+      "span_id": "S041",
+      "role": "DECISION",
+      "confidence": 0.751
+    },
+    {
+      "span_id": "S042",
+      "role": "DECISION",
+      "confidence": 0.737
+    },
+    {
+      "span_id": "S043",
+      "role": "ACTION_ITEM",
+      "confidence": 0.879
+    },
+    {
+      "span_id": "S044",
+      "role": "DECISION",
+      "confidence": 0.709
+    },
+    {
+      "span_id": "S045",
+      "role": "RECOMMENDATION",
+      "confidence": 0.676
+    }
+  ]
+}

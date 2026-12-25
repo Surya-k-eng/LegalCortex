@@ -1,0 +1,98 @@
+{
+  "hardware": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 190 Stepping 0, GenuineIntel",
+    "cores": 8,
+    "ram_gib": 7.7,
+    "python": "3.14.8",
+    "gpu": "none used (CPU only)",
+    "torch": "2.16.0+cpu"
+  },
+  "repeats": 5,
+  "before": {
+    "impl": "rank_bm25",
+    "dense": "sbert:BAAI/bge-small-en-v1.5",
+    "rss_start_mib": 138.9,
+    "corpus": {
+      "records": 244,
+      "words": 1000000,
+      "passages": 7172
+    },
+    "rss_after_corpus_mib": 160.1,
+    "build_bm25_s": 1.89,
+    "rss_after_bm25_mib": 184.7,
+    "load_dense_s": 0.02,
+    "dense_cache_hit": true,
+    "rss_after_dense_mib": 195.4,
+    "first_request_ms": {
+      "mean": 1785.33,
+      "median": 84.14,
+      "p95": 181.23,
+      "max": 17038.73
+    },
+    "request_ms": {
+      "mean": 75.99,
+      "median": 73.73,
+      "p95": 98.24,
+      "max": 144.12
+    },
+    "n_requests": 50,
+    "stage_median_ms": {
+      "filter_s": 2.1,
+      "sparse_score_s": 29.68,
+      "sparse_rank_s": 0.18,
+      "dense_encode_s": 41.34,
+      "dense_score_rank_s": 0.98,
+      "fuse_s": 0.13,
+      "total_s": 73.67
+    },
+    "peak_rss_mib": 700.7,
+    "rss_end_mib": 374.5,
+    "recall5": 0.7,
+    "mrr5": 0.525
+  },
+  "after": {
+    "impl": "csr",
+    "dense": "sbert:BAAI/bge-small-en-v1.5",
+    "rss_start_mib": 139.3,
+    "corpus": {
+      "records": 244,
+      "words": 1000000,
+      "passages": 7172
+    },
+    "rss_after_corpus_mib": 160.2,
+    "build_bm25_s": 2.1,
+    "rss_after_bm25_mib": 180.0,
+    "load_dense_s": 0.01,
+    "dense_cache_hit": true,
+    "rss_after_dense_mib": 190.5,
+    "first_request_ms": {
+      "mean": 1980.26,
+      "median": 38.13,
+      "p95": 65.51,
+      "max": 19451.24
+    },
+    "request_ms": {
+      "mean": 36.82,
+      "median": 38.52,
+      "p95": 49.58,
+      "max": 84.72
+    },
+    "n_requests": 50,
+    "stage_median_ms": {
+      "filter_s": 2.02,
+      "sparse_score_s": 0.38,
+      "sparse_rank_s": 0.14,
+      "dense_encode_s": 34.74,
+      "dense_score_rank_s": 0.94,
+      "fuse_s": 0.12,
+      "total_s": 38.47
+    },
+    "peak_rss_mib": 686.1,
+    "rss_end_mib": 679.4,
+    "recall5": 0.7,
+    "mrr5": 0.525
+  },
+  "identical_top20": true,
+  "differing_cases": []
+}

@@ -15,3 +15,4 @@ psutil
 pandas
 numpy
 nltk
+scipy

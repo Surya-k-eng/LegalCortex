@@ -91,3 +91,14 @@ if __name__ == "__main__":
             failed += 1; print(f"FAIL  {name}"); traceback.print_exc()
     print(f"\n{len(tests) - failed}/{len(tests)} passed")
     raise SystemExit(1 if failed else 0)
+
+
+def test_csr_bm25_matches_rank_bm25_scores_and_top_results():
+    import numpy as np
+    from src.search.evaluate import load_queries
+    S0 = S()
+    ref = SparseIndex(S0.corpus, "rank_bm25")
+    for q in load_queries():
+        a, b = ref.scores(q["question"]), S0.sparse.scores(q["question"])
+        assert np.abs(a - b).max() < 1e-9
+        assert list(np.argsort(-a, kind="stable")[:20]) == list(np.argsort(-b, kind="stable")[:20])

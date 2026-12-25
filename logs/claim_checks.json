@@ -1,0 +1,317 @@
+{
+  "results": [
+    {
+      "claim_id": "C01",
+      "claim": "The petitioner asserts that only INR 80,000 was received.",
+      "decision": "supported",
+      "reason": "Amounts/dates match and 100% of the claim's wording is in the passage: the cited passage says this as a party's assertion. This does not show that the payment happened.",
+      "evidence": {
+        "doc_id": "A-0001",
+        "filename": "petition.pdf",
+        "version": 1,
+        "page": 1,
+        "start": 339,
+        "end": 391,
+        "text": "The petitioner says it has received only INR 80,000.",
+        "doc_type": "petition"
+      },
+      "checks": {
+        "claim_kind": "assertion",
+        "passage_kind": "assertion",
+        "claim_amounts": [
+          80000
+        ],
+        "passage_amounts": [
+          80000
+        ],
+        "claim_dates": [],
+        "passage_dates": [],
+        "source_named": "petition",
+        "source_doc": "petition",
+        "word_coverage": 1.0
+      }
+    },
+    {
+      "claim_id": "C02",
+      "claim": "The court found that only INR 80,000 was received.",
+      "decision": "unsupported",
+      "reason": "The claim says a court found/established this, but the cited passage only records a party's assertion.",
+      "evidence": {
+        "doc_id": "A-0001",
+        "filename": "petition.pdf",
+        "version": 1,
+        "page": 1,
+        "start": 339,
+        "end": 391,
+        "text": "The petitioner says it has received only INR 80,000.",
+        "doc_type": "petition"
+      },
+      "checks": {
+        "claim_kind": "finding",
+        "passage_kind": "assertion"
+      }
+    },
+    {
+      "claim_id": "C03",
+      "claim": "The reply says that INR 480,000 was paid on 28 March 2026.",
+      "decision": "supported",
+      "reason": "Amounts/dates match and 88% of the claim's wording is in the passage: the cited passage says this as a party's assertion. This does not show that the payment happened.",
+      "evidence": {
+        "doc_id": "A-0002",
+        "filename": "response_v1.pdf",
+        "version": 1,
+        "page": 1,
+        "start": 311,
+        "end": 364,
+        "text": "It states that INR 480,000 was paid on\n28 March 2026.",
+        "doc_type": "reply"
+      },
+      "checks": {
+        "claim_kind": "assertion",
+        "passage_kind": "assertion",
+        "claim_amounts": [
+          480000
+        ],
+        "passage_amounts": [
+          480000
+        ],
+        "claim_dates": [
+          "2026-03-28"
+        ],
+        "passage_dates": [
+          "2026-03-28"
+        ],
+        "source_named": "reply",
+        "source_doc": "reply",
+        "word_coverage": 0.88
+      }
+    },
+    {
+      "claim_id": "C04",
+      "claim": "The reply says that INR 480,000 was paid on 28 March 2026.",
+      "decision": "unsupported",
+      "reason": "The claim gives 2026-03-28 but the cited passage states 2026-03-30.",
+      "evidence": {
+        "doc_id": "A-0003",
+        "filename": "response_v2.pdf",
+        "version": 2,
+        "page": 1,
+        "start": 311,
+        "end": 364,
+        "text": "It states that INR 480,000 was paid on\n30 March 2026.",
+        "doc_type": "reply"
+      },
+      "checks": {
+        "claim_kind": "assertion",
+        "passage_kind": "assertion",
+        "claim_amounts": [
+          480000
+        ],
+        "passage_amounts": [
+          480000
+        ],
+        "claim_dates": [
+          "2026-03-28"
+        ],
+        "passage_dates": [
+          "2026-03-30"
+        ]
+      }
+    },
+    {
+      "claim_id": "C05",
+      "claim": "The petition establishes that the payment date was 28 March 2026.",
+      "decision": "unsupported",
+      "reason": "The claim says a court found/established this, but the cited passage does not state it.",
+      "evidence": {
+        "doc_id": "A-0001",
+        "filename": "petition.pdf",
+        "version": 1,
+        "page": 1,
+        "start": 428,
+        "end": 491,
+        "text": "The\npetition does not state the date of the INR 80,000 receipt.",
+        "doc_type": "petition"
+      },
+      "checks": {
+        "claim_kind": "finding",
+        "passage_kind": "absent"
+      }
+    },
+    {
+      "claim_id": "C06",
+      "claim": "The reply says that INR 480,000 was paid on 30 March 2026.",
+      "decision": "supported",
+      "reason": "Amounts/dates match and 88% of the claim's wording is in the passage: the cited passage says this as a party's assertion. This does not show that the payment happened.",
+      "evidence": {
+        "doc_id": "A-0003",
+        "filename": "response_v2.pdf",
+        "version": 2,
+        "page": 1,
+        "start": 311,
+        "end": 364,
+        "text": "It states that INR 480,000 was paid on\n30 March 2026.",
+        "doc_type": "reply"
+      },
+      "checks": {
+        "claim_kind": "assertion",
+        "passage_kind": "assertion",
+        "claim_amounts": [
+          480000
+        ],
+        "passage_amounts": [
+          480000
+        ],
+        "claim_dates": [
+          "2026-03-30"
+        ],
+        "passage_dates": [
+          "2026-03-30"
+        ],
+        "source_named": "reply",
+        "source_doc": "reply",
+        "word_coverage": 0.88
+      }
+    },
+    {
+      "claim_id": "C07",
+      "claim": "Matter A's bank payment was INR 160,000 on 7 April 2026.",
+      "decision": "unsupported",
+      "reason": "blocked: the cited evidence belongs to another client (document B-0001 belongs to client_B; selected client is client_A); its text is not shown",
+      "evidence": null,
+      "checks": {}
+    },
+    {
+      "claim_id": "C08",
+      "claim": "The parties agree that the no-dues certificate was voluntary.",
+      "decision": "unsupported",
+      "reason": "The claim says the parties agree, but the cited passage records a dispute/denial.",
+      "evidence": {
+        "doc_id": "A-0001",
+        "filename": "petition.pdf",
+        "version": 1,
+        "page": 1,
+        "start": null,
+        "end": null,
+        "text": "It disputes that the certi\ufb01cate was voluntary and denies that\nthe invoice was fully settled.",
+        "doc_type": "petition"
+      },
+      "checks": {
+        "claim_kind": "agreement",
+        "passage_kind": "dispute"
+      }
+    },
+    {
+      "claim_id": "C09",
+      "claim": "Horizon Assemblies paid Aster Components INR 480,000 on 28 March 2026.",
+      "decision": "unsupported",
+      "reason": "The date 2026-03-28 does not appear in the cited passage.",
+      "evidence": {
+        "doc_id": "sc-796c056cd27c4167",
+        "filename": "public law library",
+        "version": null,
+        "page": null,
+        "start": 22534,
+        "end": 23087,
+        "text": "uniform principle applicable to all stipulations naming amounts to be paid in case of breach, and stipulations by way of penalty. The second clause of the contract provides that if for any reason the vender fails to get the sale-deed registered by the date stipulated, the amount of Rs. 25,000/- (Rs. 1,000/paid as earnest money and Rs. 24,000/- paid out of the price on delivery of possession) shall stand forfeited and the agreement shall be deemed cancelled. The covenant for forfeiture of Rs. 24,000/- is manifestly a stipulation by way of penalty. ",
+        "doc_type": "public_authority"
+      },
+      "checks": {
+        "claim_kind": "plain",
+        "passage_kind": "plain",
+        "claim_amounts": [
+          480000
+        ],
+        "passage_amounts": [
+          1000,
+          24000,
+          25000
+        ],
+        "claim_dates": [
+          "2026-03-28"
+        ],
+        "passage_dates": []
+      }
+    }
+  ],
+  "score": {
+    "rows": [
+      {
+        "claim_id": "C01",
+        "expected": "supported",
+        "decision": "supported",
+        "correct": true,
+        "reason": "Amounts/dates match and 100% of the claim's wording is in the passage: the cited passage says this as a party's assertion. This does not show that the payment happened."
+      },
+      {
+        "claim_id": "C02",
+        "expected": "unsupported",
+        "decision": "unsupported",
+        "correct": true,
+        "reason": "The claim says a court found/established this, but the cited passage only records a party's assertion."
+      },
+      {
+        "claim_id": "C03",
+        "expected": "supported",
+        "decision": "supported",
+        "correct": true,
+        "reason": "Amounts/dates match and 88% of the claim's wording is in the passage: the cited passage says this as a party's assertion. This does not show that the payment happened."
+      },
+      {
+        "claim_id": "C04",
+        "expected": "unsupported",
+        "decision": "unsupported",
+        "correct": true,
+        "reason": "The claim gives 2026-03-28 but the cited passage states 2026-03-30."
+      },
+      {
+        "claim_id": "C05",
+        "expected": "unsupported",
+        "decision": "unsupported",
+        "correct": true,
+        "reason": "The claim says a court found/established this, but the cited passage does not state it."
+      },
+      {
+        "claim_id": "C06",
+        "expected": "supported",
+        "decision": "supported",
+        "correct": true,
+        "reason": "Amounts/dates match and 88% of the claim's wording is in the passage: the cited passage says this as a party's assertion. This does not show that the payment happened."
+      },
+      {
+        "claim_id": "C07",
+        "expected": "unsupported",
+        "decision": "unsupported",
+        "correct": true,
+        "reason": "blocked: the cited evidence belongs to another client (document B-0001 belongs to client_B; selected client is client_A); its text is not shown"
+      },
+      {
+        "claim_id": "C08",
+        "expected": "unsupported",
+        "decision": "unsupported",
+        "correct": true,
+        "reason": "The claim says the parties agree, but the cited passage records a dispute/denial."
+      },
+      {
+        "claim_id": "C09",
+        "expected": "unsupported",
+        "decision": "unsupported",
+        "correct": true,
+        "reason": "The date 2026-03-28 does not appear in the cited passage."
+      }
+    ],
+    "n": 9,
+    "decision_counts": {
+      "supported": 3,
+      "unsupported": 6,
+      "needs_review": 0
+    },
+    "accuracy": 1.0,
+    "false_acceptance_rate": 0.0,
+    "false_accepts": 0,
+    "unsupported_total": 6,
+    "supported_accepted": 3,
+    "supported_total": 3,
+    "needs_review": 0
+  }
+}

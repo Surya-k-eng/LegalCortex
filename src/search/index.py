@@ -130,14 +130,60 @@ class Corpus:
 # Sparse: BM25
 # ---------------------------------------------------------------------------
 class SparseIndex:
-    def __init__(self, corpus: Corpus):
-        from rank_bm25 import BM25Okapi
+    """BM25 (Okapi, k1=1.5, b=0.75, idf floor 0.25*mean idf -- the same formula as rank_bm25.BM25Okapi).
+
+    impl="csr"       (default) term weights are precomputed once into a sparse matrix; a query only touches the columns of
+                     its own terms.  Scores are identical to rank_bm25 (tests/test_search.py checks to 1e-9).
+    impl="rank_bm25" the original library implementation: for EVERY query term it loops over every passage in Python.
+                     Kept as the 'before' in the performance comparison (src/perf/measure.py)."""
+    K1, B, EPS = 1.5, 0.75, 0.25
+
+    def __init__(self, corpus: Corpus, impl: str = "csr"):
+        self.impl = impl
         self.tokens = [tokenize(t) for t in corpus.text]
-        self.bm25 = BM25Okapi(self.tokens)
+        if impl == "rank_bm25":
+            from rank_bm25 import BM25Okapi
+            self.bm25 = BM25Okapi(self.tokens)
+        elif impl == "csr":
+            self._build_csr()
+        else:
+            raise ValueError(f"unknown sparse impl {impl!r}")
+
+    def _build_csr(self):
+        import math
+        import scipy.sparse as sp
+        vocab, rows, cols, vals = {}, [], [], []
+        dl = np.array([len(t) for t in self.tokens], dtype=np.float64)
+        for d, toks in enumerate(self.tokens):
+            counts: dict[int, int] = {}
+            for w in toks:
+                j = vocab.setdefault(w, len(vocab)); counts[j] = counts.get(j, 0) + 1
+            rows += [d] * len(counts); cols += counts.keys(); vals += counts.values()
+        n, V = len(self.tokens), len(vocab)
+        tf = sp.csr_matrix((np.array(vals, dtype=np.float64), (rows, cols)), shape=(n, V))
+        df = np.bincount(tf.indices, minlength=V).astype(np.float64)
+        idf = np.log(n - df + 0.5) - np.log(df + 0.5)
+        idf = np.where(idf < 0, self.EPS * idf.mean(), idf)               # rank_bm25: floor negatives at eps * average idf
+        avgdl = dl.sum() / n
+        norm = self.K1 * (1 - self.B + self.B * dl / avgdl)               # per passage
+        tf = tf.tocoo()
+        w = idf[tf.col] * tf.data * (self.K1 + 1) / (tf.data + norm[tf.row])
+        self.vocab = vocab
+        self.W = sp.csc_matrix((w, (tf.row, tf.col)), shape=(n, V))        # column slices = postings of one term
+        self.n = n
 
     def scores(self, query: str) -> np.ndarray:
         q = tokenize(query)
-        return np.asarray(self.bm25.get_scores(q), dtype=np.float64) if q else np.zeros(len(self.tokens))
+        if not q:
+            return np.zeros(len(self.tokens))
+        if self.impl == "rank_bm25":
+            return np.asarray(self.bm25.get_scores(q), dtype=np.float64)
+        from collections import Counter
+        c = Counter(w for w in q if w in self.vocab)                      # a repeated query term counts repeatedly, as in rank_bm25
+        if not c:
+            return np.zeros(self.n)
+        cols = np.fromiter((self.vocab[w] for w in c), dtype=np.int64)
+        return np.asarray(self.W[:, cols] @ np.fromiter(c.values(), dtype=np.float64))
 
 
 # ---------------------------------------------------------------------------
